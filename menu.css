@@ -1,0 +1,238 @@
+/* -------------------- الغلاف العلوي -------------------- */
+.navbar-wrapper {
+  position: relative;
+}
+
+/* -------------------- الشريط العلوي -------------------- */
+.navbar {
+  background: linear-gradient(to right, #294ba0, #1e52b4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 35px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+  color: #e0eaff;
+}
+
+/* -------------------- أيقونة SVG للبروفايل -------------------- */
+.profile-picture-fixed {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.profile-picture-fixed:hover {
+  transform: scale(1.1) translateY(-50%);
+}
+
+.profile-picture-fixed svg {
+  width: 26px;
+  height: 26px;
+  fill: #1e52b4;
+}
+
+/* -------------------- تأثير تحميل الصفحة -------------------- */
+body {
+  opacity: 0;
+  transition: opacity 0.6s ease-in;
+}
+
+/* -------------------- حاوية القائمة -------------------- */
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 50px auto;
+  max-width: 1200px;
+  padding: 10px;
+}
+
+/* -------------------- البطاقة -------------------- */
+.menu-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 15px;
+  width: 290px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.menu-card:hover {
+  transform: translateY(0) scale(1.02);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* إبراز البطاقة عند تحديد خيار */
+.menu-card.selected-card {
+  background-color: #f0f7ff;
+  border: 2px solid #1e52b4;
+}
+
+/* صورة المنتج */
+.menu-card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover img {
+  transform: scale(1.03);
+}
+
+/* نصوص المنتج */
+.menu-card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1e52b4;
+  margin-bottom: 10px;
+}
+
+.menu-card p {
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* -------------------- أزرار الكمية -------------------- */
+.quantity-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0;
+  gap: 10px;
+}
+
+/* أزرار + و - */
+.qty-btn {
+  background: #1e52b4;
+  color: white;
+  border: none;
+  width: 35px;
+  height: 35px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.qty-btn:hover {
+  background: #0e3a80;
+  transform: scale(1.1);
+}
+
+/* عرض الكمية */
+.qty-display,
+.quantity-box input[type="number"] {
+  min-width: 40px;
+  max-width: 60px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e52b4;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+/* -------------------- نوع الوجبة -------------------- */
+.meal-type {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+}
+
+.meal-type label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  color: #1e52b4;
+}
+
+.meal-type input[type="radio"] {
+  accent-color: #1e52b4;
+}
+
+/* -------------------- زر الطلب -------------------- */
+.menu-card .btn-order {
+  width: 100%;
+  padding: 10px 20px;
+  background-color: #1e52b4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu-card .btn-order:hover {
+  background-color: #163f8c;
+  transform: scale(1.03);
+}
+
+/* -------------------- رسالة Toast -------------------- */
+.toast-message {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1e52b4;
+  color: #fff;
+  padding: 14px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.toast-message.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-10px);
+  pointer-events: all;
+}

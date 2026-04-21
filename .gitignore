@@ -1,0 +1,13 @@
+# Database credentials - never commit this
+db_connect.php
+
+# Word documents (optional - remove this line if you want to include them)
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/

@@ -1,0 +1,222 @@
+/* contact.css - تصميم متناسق واحترافي مثل home.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(-45deg, #f1f7ff, #dbeafe, #e0ecff);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  scroll-behavior: smooth;
+  transition: opacity 1s ease;
+}
+
+/* حركة الخلفية */
+@keyframes gradientBG {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* الشريط العلوي والمعلومات */
+.top-bar,
+.info-bar {
+  text-align: center;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.top-bar {
+  background: #fffae6;
+  color: #333;
+}
+
+.info-bar {
+  background: #f1f1f1;
+  color: #555;
+}
+
+/* النافبار */
+.navbar {
+  background: #1e52b4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar .logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar .links {
+  flex-grow: 1;
+  text-align: center;
+}
+
+.navbar .links a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.navbar .links a:hover {
+  color: #ffdc73;
+}
+
+.language-switch {
+  display: flex;
+  gap: 10px;
+}
+
+.language-switch button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.language-switch img {
+  width: 22px;
+}
+
+/* الحاوية العامة */
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+/* تنسيق الحاوية الداخلية */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  max-width: 1000px;
+  width: 100%;
+  gap: 30px;
+  animation: fadeIn 1s ease;
+}
+
+.contact-image {
+  flex: 1 1 350px;
+  max-width: 400px;
+}
+
+.contact-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.contact-details {
+  flex: 1 1 300px;
+}
+
+.contact-details h1 {
+  font-size: 30px;
+  color: #1e1e1e;
+  margin-bottom: 12px;
+}
+
+.contact-details .description {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.contact-info div {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+}
+
+.contact-info div i {
+  margin-right: 10px;
+  color: #1e52b4;
+}
+
+.contact-info a {
+  color: #1e52b4;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  display: inline-block;
+  font-weight: bold;
+  text-decoration: none;
+  color: #1e52b4;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+/* زر واتساب */
+.whatsapp-link {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+  animation: pulse 2s infinite;
+}
+
+.whatsapp-icon {
+  width: 55px;
+  transition: transform 0.3s;
+}
+
+.whatsapp-icon:hover {
+  transform: scale(1.1);
+}
+
+/* حركة دخول */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

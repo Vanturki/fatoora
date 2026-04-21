@@ -1,0 +1,40 @@
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px #ccc;
+}
+input,
+select,
+button {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+}
+.card-options img {
+  width: 60px;
+  margin: 5px;
+}
+.card-options {
+  display: none;
+  margin-top: 10px;
+}
+.navbar {
+  background-color: #1e52b4;
+  padding: 10px;
+  text-align: center;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+}
+.success {
+  color: green;
+  margin-bottom: 15px;
+  font-weight: bold;
+}

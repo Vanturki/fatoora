@@ -1,0 +1,112 @@
+/* privacy.css - نسخة محسنة احترافية */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(-45deg, #e3f2fd, #dbeafe, #f0f9ff, #e0ecff);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes gradientBG {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+.privacy-container {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  width: 100%;
+  animation: fadeIn 1.5s ease;
+  text-align: start;
+}
+
+.privacy-container h1 {
+  color: #1e52b4;
+  font-size: 36px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.privacy-container h3 {
+  color: #163f8c;
+  font-size: 22px;
+  margin-bottom: 15px;
+  border-left: 4px solid #1e52b4;
+  padding-left: 10px;
+}
+
+.privacy-container p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  text-align: center;
+  text-decoration: none;
+  color: #1e52b4;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+/* زر الواتساب */
+.whatsapp-link {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 999;
+}
+
+.whatsapp-icon {
+  width: 55px;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ظهور سلس للصفحة */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
