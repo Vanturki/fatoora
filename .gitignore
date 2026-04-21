@@ -1,6 +1,9 @@
 # Database credentials - never commit this
 db_connect.php
 
+# Claude Code internal folder
+.claude/
+
 # Word documents (optional - remove this line if you want to include them)
 *.docx
 
